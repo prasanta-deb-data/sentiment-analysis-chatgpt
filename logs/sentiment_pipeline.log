@@ -1,0 +1,11 @@
+2025-12-28 01:55:38,769 - INFO - Sentiment analysis pipeline started
+2025-12-28 01:55:38,769 - INFO - Loading raw dataset
+2025-12-28 01:55:39,482 - INFO - Initial dataset size: (50001, 20)
+2025-12-28 01:55:39,610 - INFO - After filtering English tweets: (32076, 20)
+2025-12-28 01:55:39,914 - INFO - Text cleaning completed
+2025-12-28 01:55:39,914 - INFO - Applying sentiment analysis
+2025-12-28 01:55:44,550 - INFO - Sentiment classification completed
+2025-12-28 01:55:44,969 - INFO - Processed data saved
+2025-12-28 01:55:44,969 - INFO - Creating sentiment distribution plot
+2025-12-28 01:55:47,852 - INFO - Creating engagement vs sentiment plot
+2025-12-28 01:55:47,996 - INFO - Pipeline completed successfully
